@@ -1,0 +1,17 @@
+{% extends 'detector/base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="text-muted">URL</h5>
+        <div class="mb-2"><code style="word-wrap:anywhere">{{ url }}</code></div>
+        <h3>Status: {{ result }}</h3>
+        <p>Phishing probability score: <b>{{ score }}</b></p>
+        <a href="/" class="btn btn-outline-secondary">Check another</a>
+        
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
